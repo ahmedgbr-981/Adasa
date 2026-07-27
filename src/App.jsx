@@ -32,7 +32,7 @@ let router = createBrowserRouter([
       { path: "*", element: <Notfound /> },
     ],
   },
-],{basename:'Adasa'});
+],);
 
 function App() {
   const [count, setCount] = useState(0);
