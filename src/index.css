@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+body{
+    direction: rtl;
+    
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+.active{
+    background:linear-gradient(to left,#F74D00 30%,#FF6500 70%) ;
+    border-radius: 20px;
+    padding: 8px;
+    color: white;
+}
+
+.card{
+    @apply rounded-2xl bg-[#161616] 
+}
